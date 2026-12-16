@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 — Dependency updates
+
+- Update gRPC to 1.83.2 and refresh Go dependencies in the bundled CoreDNS binaries.
+
 ## 1.0.0 — First release
 
 - Native CoreDNS plugin that applies Blockinator `/api/v1/decision` policy before cache, rewrites and answer-producing plugins, with NXDOMAIN, REFUSED, NODATA and zero-address responses.
